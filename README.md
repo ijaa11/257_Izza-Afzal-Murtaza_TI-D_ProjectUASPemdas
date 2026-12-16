@@ -1,7 +1,7 @@
 # Project UAS Pemdas Kelompok 9 Kelas 2026D
 
 # ClassFund
-**Project UAS Pemdas Kelompok 9 Kelas 2026D
+**Project UAS Pemdas Kelompok 9 Kelas 2026D**
 
 ## Deskripsi Proyek
 
@@ -48,6 +48,29 @@ Menampilkan rekapitulasi keuangan yang meliputi:
 | `<fstream>` | Membaca dan menulis data ke file. |
 | `<ctime>` | Mengambil informasi tanggal dan waktu transaksi. |
 | `<string>` | Mengelola data teks. |
+
+## Implementasi Materi Pemrograman Dasar
+
+Program ClassFund menerapkan materi Pemrograman Dasar yang terdiri dari poin wajib dan poin bonus sebagai berikut.
+
+### A. Poin Wajib
+
+| No. | Materi | Implementasi dalam Program |
+|---|---|---|
+| 1 | Percabangan (`if`, `else`, `switch-case`) | Digunakan untuk menentukan pilihan menu, memvalidasi input NIM, memeriksa nominal pembayaran, serta memastikan pengeluaran tidak melebihi saldo kas. |
+| 2 | Perulangan (`for`, `while`, `do-while`) | Digunakan untuk menampilkan menu secara berulang, memproses seluruh data anggota, membaca data transaksi, dan menampilkan riwayat transaksi. |
+| 3 | Array | Digunakan untuk menyimpan kumpulan data anggota melalui `anggota[100]` dan data transaksi melalui `transaksi[10000]`. |
+| 4 | Fungsi | Digunakan untuk membagi program menjadi beberapa bagian berdasarkan tugasnya, seperti `tambahAnggota()`, `catatPembayaran()`, `catatPengeluaran()`, dan `rekapKas()`. |
+| 5 | File Handling (`<fstream>`) | Digunakan untuk menyimpan dan membaca data secara permanen melalui file `anggota.txt` dan `transaksi.txt`, menggunakan `ofstream` dan `ifstream`. |
+
+### B. Poin Bonus
+
+| No. | Materi | Implementasi dalam Program |
+|---|---|---|
+| 1 | Struct | Digunakan untuk mengelompokkan beberapa atribut yang saling berkaitan. Diterapkan melalui `struct Anggota` untuk menyimpan data anggota dan `struct Transaksi` untuk menyimpan data transaksi. |
+| 2 | Pointer | Digunakan dalam fungsi `ambilWaktu()` melalui deklarasi `tm *waktu` untuk menerima dan mengakses data waktu yang dikembalikan oleh fungsi `localtime()`. |
+| 3 | Rekursif | Digunakan dalam fungsi `totalTagihan()` dan `totalDibayar()` untuk menghitung total tagihan serta total pembayaran anggota secara rekursif. |
+
 
 ## Tujuan Proyek
 
